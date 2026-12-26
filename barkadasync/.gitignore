@@ -1,0 +1,9 @@
+# Real rooms are your users' private data. Never commit them.
+data/room_*.json
+data/rl_*.json
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

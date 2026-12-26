@@ -1,0 +1,347 @@
+/* BarkadaSync — black theme, sky blue & coral red accents */
+:root,
+[data-bs-theme="dark"] {
+    --accent: #38bdf8;
+    --accent-hover: #7dd3fc;
+    --accent-press: #0ea5e9;
+    --danger-accent: #f87171;
+    --danger-solid: #ef4444;
+    --surface: #0d0d10;
+    --surface-2: #15151a;
+    --line: #232329;
+
+    --bs-body-bg: #000;
+    --bs-body-color: #ececf0;
+    --bs-secondary-color: #8d8d99;
+    --bs-primary: #38bdf8;
+    --bs-primary-rgb: 56, 189, 248;
+    --bs-primary-text-emphasis: #7dd3fc;
+    --bs-primary-bg-subtle: rgba(56, 189, 248, 0.14);
+    --bs-primary-border-subtle: rgba(56, 189, 248, 0.35);
+    --bs-danger: #f87171;
+    --bs-danger-rgb: 248, 113, 113;
+    --bs-link-color: #38bdf8;
+    --bs-border-color: #232329;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #000 !important;
+    color: var(--bs-body-color);
+}
+
+.text-primary {
+    color: var(--accent) !important;
+}
+
+.text-danger {
+    color: var(--danger-accent) !important;
+}
+
+.min-w-0 {
+    min-width: 0;
+}
+
+/* Cards */
+.card {
+    background: var(--surface);
+    border: 1px solid var(--line) !important;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.01), 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Navbar */
+.app-nav {
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+    border-color: var(--line) !important;
+}
+
+.sync-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 8px var(--accent);
+}
+
+.sync-dot.offline {
+    background: var(--danger-solid);
+    box-shadow: 0 0 8px var(--danger-solid);
+}
+
+/* Buttons */
+.btn-primary {
+    --bs-btn-color: #000;
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-color: #000;
+    --bs-btn-hover-bg: var(--accent-hover);
+    --bs-btn-hover-border-color: var(--accent-hover);
+    --bs-btn-active-color: #000;
+    --bs-btn-active-bg: var(--accent-press);
+    --bs-btn-active-border-color: var(--accent-press);
+    --bs-btn-disabled-color: #000;
+    --bs-btn-disabled-bg: var(--accent);
+    --bs-btn-disabled-border-color: var(--accent);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-color: #000;
+    --bs-btn-hover-bg: var(--accent);
+    --bs-btn-hover-border-color: var(--accent);
+    --bs-btn-active-color: #000;
+    --bs-btn-active-bg: var(--accent-hover);
+    --bs-btn-active-border-color: var(--accent-hover);
+}
+
+.btn-outline-secondary {
+    --bs-btn-color: #a1a1ad;
+    --bs-btn-border-color: #2c2c34;
+    --bs-btn-hover-bg: #1c1c22;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-border-color: #3a3a44;
+}
+
+.btn-danger,
+.btn-outline-danger {
+    --bs-btn-color: var(--danger-accent);
+    --bs-btn-border-color: rgba(248, 113, 113, 0.45);
+    --bs-btn-hover-color: #000;
+    --bs-btn-hover-bg: var(--danger-accent);
+    --bs-btn-hover-border-color: var(--danger-accent);
+}
+
+/* Inputs */
+.form-control,
+.form-select {
+    background-color: var(--surface-2);
+    border-color: #2a2a31;
+    color: #fff;
+}
+
+.form-control::placeholder {
+    color: #666672;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: var(--surface-2);
+    color: #fff;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.18);
+}
+
+.form-check-input {
+    background-color: var(--surface-2);
+    border-color: #3a3a44;
+}
+
+.form-check-input:checked {
+    background-color: var(--accent);
+    border-color: var(--accent);
+}
+
+.form-check-input:checked[type="checkbox"] {
+    --bs-form-check-bg-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.18);
+    border-color: var(--accent);
+}
+
+hr {
+    border-color: var(--line);
+    opacity: 1;
+}
+
+/* Tabs */
+.tab-bar {
+    background: var(--surface);
+    border: 1px solid var(--line);
+}
+
+.nav-pills .nav-link {
+    color: #9b9ba8;
+}
+
+.nav-pills .nav-link:hover {
+    color: #fff;
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--accent);
+    color: #000;
+}
+
+/* Progress */
+.progress {
+    background-color: #1b1b21;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, var(--danger-accent), var(--accent));
+    transition: width 0.4s ease;
+}
+
+/* Badges */
+.member-badge {
+    background: var(--surface-2);
+    color: #e5e5ea;
+    border: 1px solid var(--line);
+    font-weight: 500;
+}
+
+.cat-badge {
+    background: rgba(56, 189, 248, 0.08);
+    color: var(--accent-hover);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.assignee-badge {
+    background: transparent;
+    color: #8d8d99;
+    border: 1px solid var(--line);
+}
+
+/* Checklist */
+.checklist-item {
+    background: var(--surface-2);
+    color: var(--bs-body-color);
+    border-radius: 12px;
+    margin-bottom: 8px;
+    border: 1px solid var(--line) !important;
+}
+
+.checklist-item.completed .item-label {
+    text-decoration: line-through;
+    color: #5f5f6b;
+}
+
+.checklist-item.completed {
+    opacity: 0.7;
+}
+
+/* Expenses */
+.expense-card {
+    background-color: var(--surface-2);
+    border-radius: 12px;
+    padding: 12px 16px;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+}
+
+.payment-row {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 14px;
+}
+
+/* Unpaid settlements highlighted in soft coral red */
+.settlement-badge {
+    background-color: rgba(248, 113, 113, 0.08);
+    border: 1px solid rgba(248, 113, 113, 0.35);
+    color: #fecaca;
+    border-radius: 12px;
+    padding: 12px 16px;
+}
+
+/* Settled-up state highlighted in sky blue */
+.alert-success {
+    background: rgba(56, 189, 248, 0.08);
+    border-color: rgba(56, 189, 248, 0.3);
+    color: var(--accent-hover);
+}
+
+/* Recent rooms */
+.recent-item {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 14px;
+    color: var(--bs-body-color);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.recent-item:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+    color: #fff;
+}
+
+::selection {
+    background: var(--accent);
+    color: #000;
+}
+
+/* Linked checklist item note in the expense form */
+.linked-note {
+    background: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 10px;
+    padding: 8px 12px;
+}
+
+/* Toast messages (replace alert popups) */
+.toast-box {
+    position: fixed;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: min(92vw, 420px);
+    pointer-events: none;
+}
+
+.app-toast {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--danger-solid);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    animation: toast-in 0.2s ease-out;
+}
+
+.app-toast.success {
+    border-left-color: var(--accent);
+}
+
+@keyframes toast-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+}
+
+/* Remove-member button inside a member badge */
+.member-x {
+    background: none;
+    border: 0;
+    color: var(--bs-secondary-color);
+    padding: 0 0 0 2px;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+.member-x:hover {
+    color: var(--danger-accent);
+}
+
+/* Numbered steps on the home page */
+.step-num {
+    flex: 0 0 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: rgba(56, 189, 248, 0.14);
+    color: var(--accent);
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}

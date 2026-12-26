@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /index.html
+Disallow: /room.html
+Disallow: /data/
+Disallow: /api.php
